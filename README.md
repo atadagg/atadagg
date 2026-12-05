@@ -2,10 +2,8 @@
 <h3 align="center">Creature</h3>
 
 <p align="center">
-  <a href="https://www.fidelioware.com" target="_blank">
     <img src="https://www.fidelioware.com/favicon.ico" width="32" height="32" alt="Fidelio Logo" />
     <strong></strong>
-  </a>
 </p>
 
 ---
