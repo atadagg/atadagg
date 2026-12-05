@@ -17,7 +17,6 @@
 ---
 
 reach me:
-*   **LinkedIn:** [Ata Dagidir](https://www.linkedin.com/in/ata-dagidir/)
 *   **Twitter/X:** [@atadawg](https://twitter.com/atadawg)
 *   **Website:** [atadag.com](https://atadag.com)
 *   **Email:** [atadagidir@gmail.com](mailto:atadagidir@gmail.com)
